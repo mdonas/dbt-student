@@ -1,0 +1,15 @@
+version: 2
+
+exposures:
+  - name: First Dashboard
+    type: dashboard
+    maturity: low
+    url: https://38c52ce1.us1a.app.preset.io/dashboard/p/6qx1bn4Dj89/
+    description: Primer dashboard
+    owner:
+      name: Marcos Donas
+      email: mdonas@stemdo.io
+
+    depends_on:
+      - ref('dim_listings_cleansed')
+      - ref('mart_fullmoon_reviews')
